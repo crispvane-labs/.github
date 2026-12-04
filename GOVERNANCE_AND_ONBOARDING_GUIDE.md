@@ -11,6 +11,8 @@ GitHub automatically applies organization-wide profile and community health defa
 - `profile/README.md` — Automatically renders as the public overview on `https://github.com/crispvane-labs`.
 - `CONTRIBUTING.md` — Applies as the default contribution, Zero-PII, and Australian IP/Moral Rights policy across all repositories in `crispvane-labs` that do not define a repository-specific `CONTRIBUTING.md`.
 - `SECURITY.md` — Applies as the default Private Vulnerability Reporting policy across all repositories.
+- `PULL_REQUEST_TEMPLATE.md` — Applies as the default pre-merge Zero-PII, security, and Australian IP provenance checklist across all pull requests.
+- `.github/ISSUE_TEMPLATE/config.yml` — Guides issue reporters away from posting security disclosures or PII in public issues and directs them to Private Vulnerability Reporting and `CONTRIBUTING.md`.
 - `LICENSE` — Standard verbatim SPDX `MIT` licence (`Copyright (c) 2026 Crispvane Labs Contributors`). Keep the file text verbatim so GitHub's `licensee` detector displays the standard `MIT license` badge. *(For repositories needing explicit patent-grant and patent-retaliation clauses, use standard SPDX `Apache-2.0` instead.)*
 
 ## 2. Recommended GitHub Organization Baseline Security Settings

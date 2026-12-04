@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Private Security Vulnerability Report (Do NOT post publicly)
+    url: https://github.com/crispvane-labs/.github/blob/main/SECURITY.md
+    about: Report potential security vulnerabilities privately via the affected repository's Security -> Report a vulnerability tab. Never post exploit details, credentials, local paths, or Personal Identifying Information (PII) in a public issue.
+  - name: Contributing & Zero-PII Guidelines
+    url: https://github.com/crispvane-labs/.github/blob/main/CONTRIBUTING.md
+    about: Review Zero-PII hygiene, GitHub noreply commit setup, and intellectual property provenance terms before submitting issues or pull requests.
