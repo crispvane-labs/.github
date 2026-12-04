@@ -32,7 +32,7 @@ Immediately after creating the `crispvane-labs` Organization, configure these or
   - Set organization/enterprise **spending limits to $0 USD** beyond included quotas until paid Actions/Packages/Copilot overages are explicitly approved.
 - **Zero-PII Git Author Setup (Every Machine):**
   - Enable **Keep my email addresses private** and **Block command line pushes that expose my email** in each member's GitHub Email Settings.
-  - Set local repository Git config to neutral contributor or GitHub `noreply` metadata before the first commit.
+  - On any fresh clone of this repository, run `./scripts/setup-zero-pii-git.sh` to activate `core.hooksPath = .githooks` and configure neutral `Crispvane Labs Contributors` `@users.noreply.github.com` commit metadata before the first commit.
   - Run `./scripts/verify-all-crispvane-repos.sh` from this repository prior to pushing to verify working-tree cleanliness, `core.hooksPath`, `noreply` commit histories, `< 50 MiB` limits, PNG metadata chunks, and Zero-PII hygiene across all local `crispvane-labs`-bound repositories.
 
 ## 3. Onboarding Future Student / Minor Personal Accounts (Ages 13–17)
