@@ -1,0 +1,25 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Environment files and local secrets
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credentials*
+
+# Python / Node environments and dependencies
+.venv/
+venv/
+node_modules/
+
+# Build outputs, release archives, and logs
+dist/
+build/
+*.zip
+*.tar.gz
+*.log
