@@ -65,7 +65,7 @@ jobs:
 
           echo "4. Checking tracked text files for non-noreply email addresses..."
           BAD_EMAILS="$((git grep -I -h -oE '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}' || true) \
-            | grep -viE '(@(users\.noreply\.github\.com|example\.com)|^noreply@github\.com)$' || true)"
+            | grep -viE '(@(users\.noreply\.github\.com|([A-Za-z0-9.-]+\.)?example\.(com|org|net)|[A-Za-z0-9.-]+\.example)|^noreply@github\.com)$' || true)"
           if [ -n "$BAD_EMAILS" ]; then
             echo "::error::Detected non-noreply email addresses in tracked files."
             FAILED=1
