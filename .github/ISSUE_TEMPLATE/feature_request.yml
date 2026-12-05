@@ -1,0 +1,47 @@
+name: Feature or Enhancement Suggestion
+description: Propose a focused, privacy-preserving improvement aligned with minimal permissions
+title: "[Enhancement]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting an improvement for a **Crispvane Labs** project.
+        Keep proposals aligned with our core principles: **Zero-PII by Default**, **minimal permissions**, and **zero unnecessary telemetry**.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or user need
+      description: Describe the friction or gap this enhancement solves.
+      placeholder: Describe the problem clearly...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Outline how the improvement should behave without broadening permissions or collecting personal data.
+      placeholder: Describe the proposed behaviour...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or trade-offs considered (optional)
+      description: Mention any simpler workarounds, compatibility impacts, or scope constraints.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: alignment_checks
+    attributes:
+      label: Scope & Privacy Checklist
+      options:
+        - label: This proposal contains zero Personal Identifying Information (PII), private URLs, or credentials.
+          required: true
+        - label: This proposal respects Zero-PII defaults and does not require unnecessary permissions or external tracking.
+          required: true

@@ -8,8 +8,9 @@
 - **Minimal Permissions & Dependencies:** Software and browser/platform utilities request only the narrowest permissions required for their stated single purpose and avoid bloated or opaque third-party dependencies.
 - **Open Standards & Clean Licensing:** Projects prioritize transparent open-source licensing, clear intellectual property provenance, and maintainable, accessible documentation.
 
-## Contributing & Security
+## Contributing, Conduct & Security
 
 - **Contributing & IP Terms:** Please review [CONTRIBUTING.md](../CONTRIBUTING.md) before opening a pull request or submitting code to any `crispvane-labs` repository.
+- **Code of Conduct:** All participants adhere to our Zero-PII, inclusive [CODE_OF_CONDUCT.md](../CODE_OF_CONDUCT.md) (adapted from Contributor Covenant v2.1).
 - **Security Reporting:** Report potential vulnerabilities privately using GitHub Private Vulnerability Reporting as outlined in [SECURITY.md](../SECURITY.md).
 - **Default Licence:** Unless a specific repository states otherwise, projects in this workspace are made available under the MIT Licence ([LICENSE](../LICENSE)).

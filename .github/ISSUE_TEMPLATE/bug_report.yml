@@ -1,0 +1,61 @@
+name: Bug Report
+description: Report a reproducible bug without sharing private details, local paths, or credentials
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue in a **Crispvane Labs** repository.
+        **Security vulnerabilities:** Never post security exploits publicly—use the repository's **Security -> Report a vulnerability** tab instead.
+        **Privacy reminder:** Scrub personal names, emails, cookies, API tokens, and local home paths (such as `/Users/<name>/` or `C:\Users\<name>\`) from all logs and screenshots.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Briefly describe the unexpected behaviour and what you expected instead.
+      placeholder: Expected behaviour vs. actual behaviour...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide clear, minimal steps so maintainers can reproduce the issue.
+      placeholder: |
+        1. Open ...
+        2. Run ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment (OS, browser/runtime, version)
+      description: List only generic software versions—do not include hostnames, serial numbers, or usernames.
+      placeholder: e.g. macOS 15, Chrome 135, extension v0.1.0
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted logs or error output (optional)
+      description: Paste only scrubbed technical error messages with zero personal data, tokens, or local paths.
+      render: text
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy_checks
+    attributes:
+      label: Zero-PII & Security Pre-Submission Checklist
+      options:
+        - label: This report is NOT a security vulnerability (security reports go to Security -> Report a vulnerability).
+          required: true
+        - label: I have scrubbed all Personal Identifying Information (PII), cookies, access tokens, and local home directory paths from text, logs, and screenshots.
+          required: true
