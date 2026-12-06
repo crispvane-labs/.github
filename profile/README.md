@@ -2,6 +2,15 @@
 
 **Crispvane Labs** (`crispvane-labs`) is an independent software engineering, information tools, and open-source research workspace focused on clean, privacy-first, standards-compliant utilities and educational software projects.
 
+## Public Repositories
+
+| Repository | Purpose | Stack & License |
+| :--- | :--- | :--- |
+| [snipvane](https://github.com/crispvane-labs/snipvane) | Privacy-first, offline-capable cross-platform text expander & snippet suite | Rust, Wasm, MV3 · MIT OR Apache-2.0 |
+| [tab-recency-trail](https://github.com/crispvane-labs/tab-recency-trail) | **CyanCue** — MRU-1 previous-tab favicon indicator & `Alt+Q` switcher | JavaScript (MV3) · Apache-2.0 |
+| [outrohome-extension](https://github.com/crispvane-labs/outrohome-extension) | **OutroHome for YouTube™** — returns finished watch pages to Home cleanly | JavaScript (MV3) · MIT |
+| [repo-starter](https://github.com/crispvane-labs/repo-starter) | Zero-PII repository template with pre-commit hooks & SHA-pinned CI | Shell · MIT |
+
 ## Core Principles
 
 - **Zero-PII by Default:** Repositories, commit histories, build packages, and documentation are designed to stay free of Personal Identifying Information (PII), hardcoded credentials, and unnecessary telemetry.
