@@ -9,6 +9,10 @@
 | [snipvane](https://github.com/crispvane-labs/snipvane) | Privacy-first, offline-capable cross-platform text expander & snippet suite | Rust, Wasm, MV3 · MIT OR Apache-2.0 |
 | [tab-recency-trail](https://github.com/crispvane-labs/tab-recency-trail) | **CyanCue** — MRU-1 previous-tab favicon indicator & `Alt+Q` switcher | JavaScript (MV3) · Apache-2.0 |
 | [outrohome-extension](https://github.com/crispvane-labs/outrohome-extension) | **OutroHome for YouTube™** — returns finished watch pages to Home cleanly | JavaScript (MV3) · MIT |
+| [lemmagauge](https://github.com/crispvane-labs/lemmagauge) | **LemmaGauge** — local-first macOS menu bar word & character counter with linguistic report | Swift (macOS) · MIT |
+| [diemleaf](https://github.com/crispvane-labs/diemleaf) | **DiemLeaf** — zero-PII, local-first integrated Android calendar & reminders app | Kotlin (Android) · Apache-2.0 |
+| [tockslip](https://github.com/crispvane-labs/tockslip) | **TockSlip** — air-gapped plain-Markdown Zettelkasten slip-box for macOS | Swift 6 AppKit, Rust core · Apache-2.0 |
+| [solfecraft-music-theory](https://github.com/crispvane-labs/solfecraft-music-theory) | **Solfecraft: Music Theory** — 100% offline, zero-PII music theory studio | Kotlin (multi-platform) · MIT |
 | [repo-starter](https://github.com/crispvane-labs/repo-starter) | Zero-PII repository template with pre-commit hooks & SHA-pinned CI | Shell · MIT |
 
 ## Core Principles
