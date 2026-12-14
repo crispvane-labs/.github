@@ -13,6 +13,9 @@
 | [diemleaf](https://github.com/crispvane-labs/diemleaf) | **DiemLeaf** — zero-PII, local-first integrated Android calendar & reminders app | Kotlin (Android) · Apache-2.0 |
 | [tockslip](https://github.com/crispvane-labs/tockslip) | **TockSlip** — air-gapped plain-Markdown Zettelkasten slip-box for macOS | Swift 6 AppKit, Rust core · Apache-2.0 |
 | [solfecraft-music-theory](https://github.com/crispvane-labs/solfecraft-music-theory) | **Solfecraft: Music Theory** — 100% offline, zero-PII music theory studio | Kotlin (multi-platform) · MIT |
+| [keep-to-blogger](https://github.com/crispvane-labs/keep-to-blogger) | **Keep to Blogger Drafts** — Antigravity plugin importing local files to Google Keep & private Blogger drafts | Python (Antigravity plugin) · MIT |
+| [spoolvane](https://github.com/crispvane-labs/spoolvane) | **SpoolVane** — zero-PII Cloud Run & MCP relay streaming Google Photos to private YouTube drafts | Python, Docker (Cloud Run) · MIT |
+| [curatedtech-blog-backup](https://github.com/crispvane-labs/curatedtech-blog-backup) | **CuratedTech Blog Backup** — zero-PII backup & ownership-proof archive for www.curatedtech.au | HTML, CSS (Blogger) · Unlicensed |
 | [repo-starter](https://github.com/crispvane-labs/repo-starter) | Zero-PII repository template with pre-commit hooks & SHA-pinned CI | Shell · MIT |
 
 ## Core Principles
