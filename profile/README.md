@@ -16,6 +16,7 @@
 | [keep-to-blogger](https://github.com/crispvane-labs/keep-to-blogger) | **Keep to Blogger Drafts** — Antigravity plugin importing local files to Google Keep & private Blogger drafts | Python (Antigravity plugin) · MIT |
 | [spoolvane](https://github.com/crispvane-labs/spoolvane) | **SpoolVane** — zero-PII Cloud Run & MCP relay streaming Google Photos to private YouTube drafts | Python, Docker (Cloud Run) · MIT |
 | [curatedtech-blog-backup](https://github.com/crispvane-labs/curatedtech-blog-backup) | **CuratedTech Blog Backup** — zero-PII backup & ownership-proof archive for www.curatedtech.au | HTML, CSS (Blogger) · Unlicensed |
+| [curatedtech-chess](https://github.com/crispvane-labs/curatedtech-chess) | **Ephemeral Correspondence Chess** — long-distance correspondence chess Worker & Durable Object for Curated Tech Ideas | JavaScript (Cloudflare Workers) · Unlicensed |
 | [repo-starter](https://github.com/crispvane-labs/repo-starter) | Zero-PII repository template with pre-commit hooks & SHA-pinned CI | Shell · MIT |
 
 ## Core Principles
