@@ -31,3 +31,7 @@
 - **Code of Conduct:** All participants adhere to our Zero-PII, inclusive [CODE_OF_CONDUCT.md](../CODE_OF_CONDUCT.md) (adapted from Contributor Covenant v2.1).
 - **Security Reporting:** Report potential vulnerabilities privately using GitHub Private Vulnerability Reporting as outlined in [SECURITY.md](../SECURITY.md).
 - **Default Licence:** Unless a specific repository states otherwise, projects in this workspace are made available under the MIT Licence ([LICENSE](../LICENSE)).
+
+## Official Website & Legal Documentation
+
+- **Official Website:** [https://www.crispvanelabs.com/](https://www.crispvanelabs.com/)
