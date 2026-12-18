@@ -17,6 +17,7 @@
 | [spoolvane](https://github.com/crispvane-labs/spoolvane) | **SpoolVane** — zero-PII Cloud Run & MCP relay streaming Google Photos to private YouTube drafts | Python, Docker (Cloud Run) · MIT |
 | [curatedtech-blog-backup](https://github.com/crispvane-labs/curatedtech-blog-backup) | **CuratedTech Blog Backup** — zero-PII backup & ownership-proof archive for www.curatedtech.au | HTML, CSS (Blogger) · Unlicensed |
 | [curatedtech-chess](https://github.com/crispvane-labs/curatedtech-chess) | **Ephemeral Correspondence Chess** — long-distance correspondence chess Worker & Durable Object for Curated Tech Ideas | JavaScript (Cloudflare Workers) · Unlicensed |
+| [lexiweft-universal](https://github.com/crispvane-labs/lexiweft-universal) | **Lexiweft Universal** — cross-platform adaptive web reader and Lexiweft Studio offline snippet library | JavaScript, Swift, Kotlin (MV3, cross-platform) · MIT |
 | [repo-starter](https://github.com/crispvane-labs/repo-starter) | Zero-PII repository template with pre-commit hooks & SHA-pinned CI | Shell · MIT |
 
 ## Core Principles
