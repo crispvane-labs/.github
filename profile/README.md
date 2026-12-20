@@ -18,6 +18,14 @@
 | [curatedtech-blog-backup](https://github.com/crispvane-labs/curatedtech-blog-backup) | **CuratedTech Blog Backup** — zero-PII backup & ownership-proof archive for www.curatedtech.au | HTML, CSS (Blogger) · Unlicensed |
 | [curatedtech-chess](https://github.com/crispvane-labs/curatedtech-chess) | **Ephemeral Correspondence Chess** — long-distance correspondence chess Worker & Durable Object for Curated Tech Ideas | JavaScript (Cloudflare Workers) · Unlicensed |
 | [lexiweft-universal](https://github.com/crispvane-labs/lexiweft-universal) | **Lexiweft Universal** — cross-platform adaptive web reader and Lexiweft Studio offline snippet library | JavaScript, Swift, Kotlin (MV3, cross-platform) · MIT |
+| [Sheafmark-macos](https://github.com/crispvane-labs/Sheafmark-macos) | **Sheafmark** — Markdown Notes & Multi-AI Chat for macOS | Swift (macOS) · MIT |
+| [plovren](https://github.com/crispvane-labs/plovren) | **Plovren** — local-first, zero-PII macOS anti-typejacking focus-guard & accidental authorisation blocker | Swift (macOS) · MIT |
+| [outrohome-firefox-extension](https://github.com/crispvane-labs/outrohome-firefox-extension) | **OutroHome for YouTube™ (Firefox Edition)** — zero-data Firefox MV3 extension returning finished watch pages to Home | JavaScript (Firefox MV3) · MIT |
+| [solfecraft-macos](https://github.com/crispvane-labs/solfecraft-macos) | **Solfecraft for macOS** — offline sandboxed zero-PII music theory SwiftUI app | Swift (macOS) · Proprietary |
+| [solfecraft-ios](https://github.com/crispvane-labs/solfecraft-ios) | **Solfecraft for iPhone** — offline zero-PII music theory SwiftUI app | Swift (iOS) · Proprietary |
+| [rousegrid](https://github.com/crispvane-labs/rousegrid) | **Rousegrid** — zero-PII local-first multilingual spoken wake-up action reminder alarm app | Dart, Kotlin, Swift (cross-platform) · MIT |
+| [trayberth](https://github.com/crispvane-labs/trayberth) | **Trayberth** — offline-first Food Court Available Table Finder for Android, iPhone & macOS | Kotlin, Swift (Android, iOS, macOS) · Proprietary |
+| [stelrim](https://github.com/crispvane-labs/stelrim) | **Stelrim** — native macOS 9:16 vertical YouTube Shorts recorder with ordered BYOK multilingual AI captions | Swift (macOS) · Proprietary |
 | [repo-starter](https://github.com/crispvane-labs/repo-starter) | Zero-PII repository template with pre-commit hooks & SHA-pinned CI | Shell · MIT |
 
 ## Core Principles
